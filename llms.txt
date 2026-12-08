@@ -1,0 +1,30 @@
+# Melody Generator
+
+> Play, record, edit, and practice music in the browser. Imported files and audio input are processed on the device.
+
+## Tools
+
+- [Melody Generator](https://melodygenerator.app/): Play piano in your browser. Record and edit melodies, make beats, or practice a song on keys, guitar, or voice.
+- [Play Along Online](https://melodygenerator.app/play-along-online/): Use Play Along Online to practice a library melody on keys or guitar. Slow down, preview the notes, and choose whether the music waits for the right note.
+- [Online Metronome](https://melodygenerator.app/online-metronome/): Set an online metronome to 40 to 220 BPM, choose a time signature, and hear the accents. Count steady beats, swing, triplets, or smaller subdivisions.
+- [Chord Recognition](https://melodygenerator.app/chord-recognition/): Use chord recognition to name triads and seventh chords from the notes you hold on the onscreen piano or a connected MIDI keyboard, including inversions.
+- [Online Guitar Amp](https://melodygenerator.app/online-guitar-amp/): Use an online guitar amp with your guitar audio interface. Monitor the live input through effects, then save either a clean or a processed take as WAV.
+- [Circle of Fifths](https://melodygenerator.app/circle-of-fifths/): Explore the circle of fifths to hear related keys, try chord inversions on piano, and hear standard-tuning guitar fingerings before you try them on guitar.
+- [Guitar Tab Creator](https://melodygenerator.app/guitar-tab-creator/): Use the guitar tab creator to write frets by hand or capture one note at a time through a microphone or interface. Play your tab and download text or WAV.
+- [Online Guitar Tuner](https://melodygenerator.app/online-guitar-tuner/): Use the online guitar tuner with your microphone or audio interface. Read the pitch in cents and tune a standard guitar, Drop D guitar, bass or ukulele.
+- [Virtual Guitar](https://melodygenerator.app/virtual-guitar/): Play a virtual guitar with 24 frets in standard tuning. Slide or bend notes, switch string sounds, and build a pedal chain you can hear as you play each note.
+- [Guitar Practice Routine](https://melodygenerator.app/guitar-practice-routine/): Build a guitar practice routine with short standard-tuning drills. Follow the scrolling tab with a guide sound or connect your guitar for live feedback.
+- [Online Karaoke](https://melodygenerator.app/online-karaoke/): Use online karaoke to sing a melody into your microphone and see how close your pitch is. Slow it down, change the octave, or follow the built-in piano guide.
+- [Music Beat Maker](https://melodygenerator.app/music-beat-maker/): Use a music beat maker to build drum loops on a sixteenth-note grid. Pick drum samples, upload or record a sound, and download a drum loop as stereo WAV.
+- [Audio Mixer Online](https://melodygenerator.app/audio-mixer-online/): Use the audio mixer online to combine your melodies, drum tracks, and voice takes. Move or trim clips, set volume and pan, and export the mix as a WAV.
+- [Melody Generator](https://melodygenerator.app/melody-generator/): Use the melody generator to write a phrase in a key and rhythm you choose. Add chords, bass, or drums, then play a preview or download MIDI, WAV, or MP3.
+- [Audio to MIDI](https://melodygenerator.app/audio-to-midi/): Convert MP3, WAV or a recording to MIDI in your browser. Listen to the original, edit notes and drum hits, then download the parts you want as a MIDI file.
+- [Melody Studio](https://melodygenerator.app/sandbox/staff/): Play with your computer keyboard or MIDI controller. Record a melody and edit it as notation, tablature, or on a piano roll.
+- [Melodies](https://melodygenerator.app/melodies/): Browse the Melody Generator library for scores and guitar exercises. Pick a song to play, practice on keys or guitar, or sing along.
+- [About Melody Generator](https://melodygenerator.app/about/): Igor Polyakov on why he made a musical instrument out of his laptop keyboard, and how it grew into Melody Generator.
+
+## Optional
+
+- [Privacy Policy](https://melodygenerator.app/privacy-policy/): Learn what Melody Generator stores in your browser and what it shares with hosting, analytics and optional AI services.
+- [Terms of Use](https://melodygenerator.app/terms-of-use/): Read the terms for using Melody Generator, including how they apply to your music and imported files.
+- [Refund Policy](https://melodygenerator.app/refund-policy/): Melody Generator is free to use. Billing and refunds for optional AI services go through the provider you choose.

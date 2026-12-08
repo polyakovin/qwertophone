@@ -3,16 +3,80 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Melody Generator</title>
+    <title>Page not found - Melody Generator</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="/brand/favicon-120.png"
+      sizes="120x120"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/brand/favicon.svg"
+      sizes="any"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/brand/apple-touch-icon.png"
+      sizes="180x180"
+    />
     <script>
-      // Load the app at the root and let index.html restore the requested URL.
-      if (window.location.pathname !== '/') {
-        const { href, origin } = window.location;
-        window.location.replace('/#' + href.slice(origin.length));
+      const legacyRoutes = ["/play-along","/metronome","/guitar-amp","/chords","/tab-creator","/tuner","/karaoke","/drum-machine","/arrangement","/generate-melody","/instrument-sounds","/midi-audio-input","/effects","/record","/flying-notes","/import-melody","/tablature","/tablature/guitar-drop-d","/tablature/bass","/tablature/ukulele","/edit-melody","/sandbox/details"];
+      const { pathname, search, hash } = window.location;
+      const path = pathname.replace(/\/$/, '');
+      const song = path.match(
+        /^\/(?:melodies|play-along|karaoke)\/(saved-(?:\d+|[\w-]{21}))$/,
+      );
+      let hasSavedSong = false;
+      if (song) {
+        try {
+          const library = JSON.parse(
+            localStorage.getItem('qwertophone.savedMelodies.v1') || '[]',
+          );
+          hasSavedSong =
+            Array.isArray(library) &&
+            library.some(item => item?.id === song[1]);
+        } catch {}
+      }
+      if (legacyRoutes.includes(path) || hasSavedSong) {
+        window.location.replace('/#' + pathname + search + hash);
       }
     </script>
+    <style>
+      body {
+        background: #eef6f3;
+        color: #16363d;
+        font: 1rem/1.5 system-ui;
+        margin: 0 auto;
+        padding: 24px 16px;
+        max-width: 52rem;
+      }
+      a {
+        color: #08776c;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-right: 12px;
+      }
+      main {
+        margin-block: 48px;
+      }
+    </style>
   </head>
   <body>
-    <p><a href="/">Open Melody Generator</a></p>
+    <header>
+      <nav aria-label="Tools">
+        <a href="/">Melody Generator</a>
+        <a href="/sandbox/staff/">Melody Studio</a>
+        <a href="/melodies/">Melodies</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Page not found</h1>
+      <p>Check the address or choose a tool from the home page.</p>
+      <a href="/">See all tools</a>
+    </main>
+    <footer><a href="/about/">About Melody Generator</a></footer>
   </body>
 </html>
